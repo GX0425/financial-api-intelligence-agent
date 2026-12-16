@@ -1,0 +1,25 @@
+seed_url: "https://site.financialmodelingprep.com/playground/all-transaction-types"
+output_file: "output/financial_api_catalog.xlsx"
+model: "gpt-6.3-astra"
+llm_batch_size: 8
+concurrency: 2
+request_timeout_seconds: 40
+headless: true
+resume: true
+# trial_mode: company_search | all
+trial_mode: company_search
+
+excel:
+  overview_sheet: "接口总览"
+  columns:
+    - 接口分类
+    - 接口名称
+    - 接口作用
+    - Endpoint
+    - 请求方式
+    - 必填参数
+    - 示例参数
+    - 数据格式
+    - 返回字段
+    - 数据来源
+    - 更新频率
